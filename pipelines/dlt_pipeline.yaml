@@ -1,0 +1,15 @@
+id: 54ab8056-d3ef-4574-a0fc-c06f37ed66c1
+pipeline_type: WORKSPACE
+name: New Pipeline 2026-01-30 11:32
+libraries:
+  - glob:
+      include: /Workspace/Users/dgoyal4_be22@thapar.edu/New Pipeline 2026-01-30
+        11:32/transformations/**
+schema: default
+continuous: false
+development: false
+photon: true
+channel: CURRENT
+catalog: workspace
+serverless: true
+root_path: /Workspace/Users/dgoyal4_be22@thapar.edu/New Pipeline 2026-01-30 11:32
